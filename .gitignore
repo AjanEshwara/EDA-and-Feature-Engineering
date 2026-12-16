@@ -214,6 +214,10 @@ tempCodeRunnerFile.py
 # PyPI configuration file
 .pypirc
 
+#data files
+*.csv
+*.xlsx
+*.json
 # Marimo
 marimo/_static/
 marimo/_lsp/
